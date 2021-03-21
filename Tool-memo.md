@@ -65,5 +65,8 @@ DATABASES={
       'HOST':'ip地址（可以是服务器也可以是本地）',  
       'PORT':'端口'  
   }  
-}
+}  
+## [安装Vitual Studio Code](https://qiita.com/yoshiyasu1111/items/e21a77ed68b52cb5f7c8)  
+sudo snap install --classic code  
+卸载：sudo snap remove code
 
