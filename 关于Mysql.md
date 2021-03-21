@@ -14,4 +14,10 @@ drop user 'dj@localhost';
 * 查看database  
 show databases;
 * 创建database  
-create database dj_database
+create database dj_database;  
+* 选择database
+use dj_database;  
+* 查看所选database的tables  
+show tables;
+
+
