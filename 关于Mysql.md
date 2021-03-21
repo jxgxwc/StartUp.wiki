@@ -1,3 +1,15 @@
+> Mysql port：3306  
+
 * 查看host名、user名、密码hash：  
 SELECT Host, User, authentication_string FROM mysql.user;
 
+* 创建用户  
+create user 'dj'@'localhost' identified by 'Django123!';  
+* 查看用户权限  
+show grants for dj;
+* 删除用户
+drop user 'dj@localhost';  
+* 查看database  
+show databases;
+* 创建database  
+create database dj_database
