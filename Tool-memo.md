@@ -12,4 +12,7 @@ sudo apt install nginx
 process: ps ax | grep nginx  
 network: ss -natu | grep LISTEN  
 webbrowser: 127.0.0.1:80  
-
+* 安装mysql
+sudo apt install mysql-server  
+安装mysql security patch：sudo mysql_secure_installation  
+确认mysql是否能正常进入：sudo mysql
