@@ -50,4 +50,7 @@ Tornado → 非阻塞式服务器，速度快
 ##  [Django入门](https://docs.djangoproject.com/en/3.1/intro/tutorial01/)  
 * 创建一个project：django-admin startproject mysite
 * 运行web服务：python manage.py runserver
-* 运行web app：python manage.py startapp polls （注：这里运行了一个polls的服务）
+* 运行web app：python manage.py startapp polls （注：这里运行了一个polls的服务）  
+* 与SQL交互：mysql需要[mysqlclient](https://docs.djangoproject.com/en/3.1/ref/databases/#mysql-notes)  
+安装必要的库：sudo apt-get install python3-dev default-libmysqlclient-dev build-essential  
+安装mysqlclient：pip install mysqlclient
