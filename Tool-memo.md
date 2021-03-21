@@ -6,7 +6,10 @@ https://hacknote.jp/archives/43300/
 
 ## LEMP(python) for ubuntu
 
-* 安装nginx
+* 安装nginx  
 sudo apt install nginx
-* 确认nginx是否启动
-ps ax | grep nginx
+* 确认nginx是否启动  
+process: ps ax | grep nginx  
+network: ss -natu | grep LISTEN
+webbrowser: 127.0.0.1:80
+
