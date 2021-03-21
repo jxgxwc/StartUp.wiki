@@ -55,7 +55,7 @@ Tornado → 非阻塞式服务器，速度快
 安装必要的库：sudo apt-get install python3-dev default-libmysqlclient-dev build-essential  
 安装mysqlclient：pip install mysqlclient  
 * 因为默认sql库是sqllite3，换mysql需要修改/mysite/setting.py里DATABASE的设定  
-> 配置数据库：  
+> [配置数据库](https://blog.csdn.net/lemontan123/article/details/81870430)：  
 DATABASES={    
   'default':{  
       'ENGINE' :'django.db.backends.mysql',  
