@@ -59,8 +59,8 @@ Tornado → 非阻塞式服务器，速度快
 DATABASES={    
   'default':{  
       'ENGINE' :'django.db.backends.mysql',  
-      'NAME':'数据库名’,  
-      'USER':'用户名’， 
+      'NAME':'数据库名',  
+      'USER':'用户名',  
       'PASSWORD'：'数据库密码',  
       'HOST':'ip地址（可以是服务器也可以是本地）',  
       'PORT':'端口'  
