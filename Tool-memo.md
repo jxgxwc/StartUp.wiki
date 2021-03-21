@@ -53,4 +53,17 @@ Tornado → 非阻塞式服务器，速度快
 * 运行web app：python manage.py startapp polls （注：这里运行了一个polls的服务）  
 * 与SQL交互：需要安装[mysqlclient](https://pypi.org/project/mysqlclient/)  
 安装必要的库：sudo apt-get install python3-dev default-libmysqlclient-dev build-essential  
-安装mysqlclient：pip install mysqlclient
+安装mysqlclient：pip install mysqlclient  
+* 因为默认sql库是sqllite3，换mysql需要修改/mysite/setting.py里DATABASE的设定  
+> 配置数据库：  
+DATABASES={    
+  'default':{  
+      'ENGINE' :'django.db.backends.mysql',  
+      'NAME':'数据库名’,  
+      'USER':'用户名’， 
+      'PASSWORD'：'数据库密码',  
+      'HOST':'ip地址（可以是服务器也可以是本地）',  
+      'PORT':'端口'  
+  }  
+}
+
