@@ -16,3 +16,9 @@ webbrowser: 127.0.0.1:80
 sudo apt install mysql-server  
 安装mysql security patch：sudo mysql_secure_installation  
 确认mysql是否能正常进入：sudo mysql
+* 安装python  
+sudo apt install python3 （ubuntu自带）  
+安装python用的web开发框架（↓三大框架）  
+Django → 功能全面  
+Flask → 小巧灵活，适合DIY  
+Tornado → 非阻塞式服务器，速度快
