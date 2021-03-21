@@ -10,6 +10,6 @@ https://hacknote.jp/archives/43300/
 sudo apt install nginx
 * 确认nginx是否启动  
 process: ps ax | grep nginx  
-network: ss -natu | grep LISTEN
-webbrowser: 127.0.0.1:80
+network: ss -natu | grep LISTEN  
+webbrowser: 127.0.0.1:80  
 
