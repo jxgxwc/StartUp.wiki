@@ -1,10 +1,33 @@
-## HTML validator　检查HTML潜在的问题
-https://validator.w3.org/nu/?showsource=yes&doc=https://jxgxwc.github.io/intro-html
+## [HTML validator](https://validator.w3.org/nu/?showsource=yes&doc=https://jxgxwc.github.io/intro-html)　  
+用于检查HTML code的问题
 
-## AWS费用计算（2018年9月）
-https://hacknote.jp/archives/43300/
 
-## LEMP(python) for ubuntu
+## [AWS费用计算（2018年9月）](https://hacknote.jp/archives/43300/)
+* Webサーバー1台構成の1ヶ月間の見積もり  
+> EC2 t3.small  ： 2,266円/月 ※ 2vCPU、メモリ2GB  
+EBS SSD 50GB  ：   672円/月  
+転送量 50GB    ：   784円/月  
+==========================  
+合計：            **_3,722円/月_**  
+* Webサーバー2台、RDS 1台構成の1ヶ月間の見積もり  
+> [Webサーバー 1台目]  
+EC2 t3.small           ： 2,266円/月 ※ 2vCPU、メモリ2GB  
+EBS SSD 50GB           ：   672円/月  
+[Webサーバー 2台目]  
+EC2 t3.small           ： 2,266円/月 ※ 2vCPU、メモリ2GB  
+EBS SSD 50GB           ：   672円/月  
+[DBサーバー(MySQL)]  
+RDS db.t2.small        ： 4,333円/月 ※ 1vCPU、メモリ2GB  
+汎用 (SSD) ストレージ 50GB ：   772円/月  
+[ロードバランサ]  
+ELB(Classic) 50GB      ： 2,294円/月   
+転送量 50GB             ：   784円/月  
+EC2間データ転送 50GB     ：    56円/月  
+EC2-RDS間データ転送 50GB ：    56円/月  
+======================================  
+合計：                     **_14,171円/月_**
+
+## [LEMP for ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-20-04-ja)
 
 * 安装nginx  
 sudo apt install nginx
@@ -16,9 +39,14 @@ webbrowser: 127.0.0.1:80
 sudo apt install mysql-server  
 安装mysql security patch：sudo mysql_secure_installation  
 确认mysql是否能正常进入：sudo mysql
+
 * 安装python  
 sudo apt install python3 （ubuntu自带）  
-安装python用的web开发框架（↓三大框架）  
+安装python用的web开发框架（↓[主流框架](https://www.zhihu.com/question/20706333)）  
 Django → 功能全面  
 Flask → 小巧灵活，适合DIY  
 Tornado → 非阻塞式服务器，速度快
+
+##  [Django入门](https://docs.djangoproject.com/en/3.1/intro/tutorial01/)  
+* 创建一个project：django-admin startproject mysite
+
