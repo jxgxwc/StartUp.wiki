@@ -47,10 +47,14 @@ Django → 功能全面
 Flask → 小巧灵活，适合DIY  
 Tornado → 非阻塞式服务器，速度快
 
-* 安装Django
+* 安装Django  
 从[官网](https://www.djangoproject.com/download/)上下载最新版本  
 pip install Django==3.1.7  
-（弹出需先安装sudo apt install python3-pip提示，安装即可）
+（弹出需先安装sudo apt install python3-pip提示，安装即可）  
+
+## [Vitual Studio Code](https://qiita.com/yoshiyasu1111/items/e21a77ed68b52cb5f7c8)  
+安装：sudo snap install --classic code  
+卸载：sudo snap remove code  
 
 ##  [Django入门](https://docs.djangoproject.com/en/3.1/intro/tutorial01/)  
 * 创建一个project：django-admin startproject mysite
@@ -71,7 +75,5 @@ DATABASES={
       'PORT':'端口'  
   }  
 }  
-## [Vitual Studio Code](https://qiita.com/yoshiyasu1111/items/e21a77ed68b52cb5f7c8)  
-安装：sudo snap install --classic code  
-卸载：sudo snap remove code
+
 
