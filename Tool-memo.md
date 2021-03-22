@@ -1,6 +1,10 @@
 ## [HTML validator](https://validator.w3.org/nu/?showsource=yes&doc=https://jxgxwc.github.io/intro-html)　  
 用于检查HTML code的问题
 
+## [不小心把apt-get进程杀掉了  ](https://qiita.com/jizo/items/9496496a3156dd39d91a)
+症状：Could not get lock /var/lib/dpkg/lock - open (11: Resource temporarily unavailable)  
+解决办法：sudo rm /var/lib/apt/lists/lock  
+sudo rm /var/cache/apt/archives/lock
 
 ## [AWS费用计算（2018年9月）](https://hacknote.jp/archives/43300/)
 * Webサーバー1台構成の1ヶ月間の見積もり  
