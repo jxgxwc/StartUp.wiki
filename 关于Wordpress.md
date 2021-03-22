@@ -1,3 +1,4 @@
+[参考来源](https://blog.csdn.net/wf632856695/article/details/81629128)
 * 下载与解压  
 wget http://wordpress.org/latest.tar.gz  
 tar -xzvf latest.tar.gz  
