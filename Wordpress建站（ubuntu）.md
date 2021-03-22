@@ -16,7 +16,7 @@ cp -r /root/wordpress/* /var/www/html
 根据需要赋予权限：chown -R www-data:www-data /var/www/html  
 （用sudo cp的话不要也行）  
 若出现访问wp-admin 403 forbbien，则可能是因为[伪静态](https://www.51php.com/wordpress/25399.html)问题。  
-解决方法：在/etc/nginx.conf里，或是/etc/nginx/sites-available（本次是这里的问题）里设置  
+解决方法：在/etc/nginx/sites-available/default文件里的location里增加以下设置  
 > location / {  
         if (-f $request_filename/index.html){  
             rewrite (.*) $1/index.html break;  
