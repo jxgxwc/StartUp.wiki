@@ -21,5 +21,6 @@ cp -r /root/wordpress/* /var/www/html
     root   html;  
     index index.php index.html index.htm;  
  }  
-sudo nginx -t  
+
+之后重启nginx服务sudo nginx -t  
 /etc/init.d/nginx restart
