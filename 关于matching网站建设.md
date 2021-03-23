@@ -4,6 +4,6 @@
 
 ### 开销
 * 域名：100日元/年
-* 服务器：xserver租用 1000日元/月
+* 服务器：[xserver](https://www.xserver.ne.jp/login_server.php?request_page=action_user_serverinfo_index%3Dtrue)租用 1000日元/月
 * wordpress  
   * Rife Pro（主题）：4800日元/年
